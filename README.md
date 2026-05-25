@@ -39,12 +39,33 @@ git push -u origin main
 
 Отправьте эту ссылку заказчику.
 
+## Структура проекта
+
+```
+src/
+  app/              — корневой App
+  sections/         — блоки страницы (hero, каталог, цены…)
+  components/
+    layout/         — шапка, подвал
+    catalog/        — карточки и фото тортов
+    order/          — форма заказа
+    effects/        — анимации React Bits
+    common/         — мелкие UI-элементы
+  data/             — тексты, цены, ссылки
+  hooks/            — хуки
+  lib/              — утилиты (скролл, preload)
+  styles/           — CSS и константы вёрстки
+public/             — картинки и статика
+```
+
+Файлы в корне (`package.json`, `vite.config.ts`, `tsconfig.json`) — настройки сборки, их обычно не переносят.
+
 ## Настройка контента
 
 - Тексты, цены, контакты: `src/data/site.ts`
 - Фото: `public/images/cake-1.svg` … `cake-4.svg` (локально, без интернета)
 - Свои фото: положите `.jpg` в `public/images/` и укажите `/images/имя.jpg` в `site.ts`
-- Компоненты React Bits: `src/components/`
+- Анимации React Bits: `src/components/effects/`
 
 ## Компоненты React Bits
 

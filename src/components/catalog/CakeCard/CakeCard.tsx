@@ -1,5 +1,5 @@
-import CakeImage from '@/components/CakeImage/CakeImage'
-import GlareHover from '@/components/GlareHover/GlareHover'
+import CakeImage from '@/components/catalog/CakeImage/CakeImage'
+import GlareHover from '@/components/effects/GlareHover/GlareHover'
 import type { Cake } from '@/data/site'
 
 type CakeCardProps = {

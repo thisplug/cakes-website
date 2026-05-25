@@ -1,5 +1,5 @@
 import { useEffect, useId, useState, type FormEvent } from 'react'
-import CakeImage from '@/components/CakeImage/CakeImage'
+import CakeImage from '@/components/catalog/CakeImage/CakeImage'
 import type { Cake } from '@/data/site'
 import { cakes, site } from '@/data/site'
 
