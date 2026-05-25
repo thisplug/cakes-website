@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Праздничный торт">
+  <defs>
+    <linearGradient id="bg" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#120f18"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="610" rx="250" ry="52" fill="#120f18" opacity=".45"/>
+  <rect x="190" y="340" width="420" height="240" rx="32" fill="#f97316"/>
+  <rect x="220" y="250" width="360" height="110" rx="24" fill="#c4b5fd"/>
+  <rect x="385" y="180" width="30" height="90" rx="4" fill="#a855f7"/><ellipse cx="400" cy="175" rx="18" ry="28" fill="#ea580c" opacity=".9"/>
+</svg>

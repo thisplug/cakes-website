@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Торт">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#120f18"/>
+    </linearGradient>
+    <linearGradient id="cake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#bg)"/>
+  <ellipse cx="450" cy="520" rx="220" ry="45" fill="#1e1030" opacity=".9"/>
+  <rect x="250" y="300" width="400" height="200" rx="28" fill="url(#cake)"/>
+  <rect x="280" y="240" width="340" height="80" rx="20" fill="#c4b5fd"/>
+  <circle cx="360" cy="270" r="14" fill="#faf5ff"/><circle cx="450" cy="255" r="12" fill="#a855f7"/><circle cx="540" cy="275" r="13" fill="#faf5ff"/>
+</svg>
